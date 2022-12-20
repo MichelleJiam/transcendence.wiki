@@ -52,6 +52,9 @@ Source: [identifiers](https://google.github.io/styleguide/tsguide.html#identifie
     
 - Use full words over abbreviations, e.g. `StudentDashboardSettings.vue` instead of `SdSettings.vue`
 
+# Comments
+- Use `/* ... */` for multiline comments and `//` for single-line comments.
+
 # Indentation
 
 2 spaces
@@ -60,7 +63,6 @@ Source: [identifiers](https://google.github.io/styleguide/tsguide.html#identifie
 
 - [Symbol visibility](https://google.github.io/styleguide/tsguide.html#visibility)
 - [Instantiating primitive types](https://google.github.io/styleguide/tsguide.html#primitive-types-wrapper-classes)
-- [Commenting styles](https://google.github.io/styleguide/tsguide.html#jsdoc-vs-comments)
 
 # Setting up ESLint and Prettier
 
