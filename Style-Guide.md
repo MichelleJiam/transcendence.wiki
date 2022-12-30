@@ -8,7 +8,7 @@ Source: [identifiers](https://google.github.io/styleguide/tsguide.html#identifie
 
 ## Class/enums/type parameters
 
-- **Pascal case**: every word is capitalized, no underscores.
+- **PascalCase**: every word is capitalized, no underscores.
     
     e.g. `JustANormalClass`, `Array<T>`
     
@@ -16,7 +16,7 @@ Source: [identifiers](https://google.github.io/styleguide/tsguide.html#identifie
 
 ## Variable/function/property
 
-- **Camel case**: first word lowercase, every other word capitalized, no underscores.
+- **camelCase**: first word lowercase, every other word capitalized, no underscores.
 - Private variables **MUST NOT** be prefixed with `_`
     
     e.g. `myFunction` , `classVariable`
@@ -24,14 +24,14 @@ Source: [identifiers](https://google.github.io/styleguide/tsguide.html#identifie
 
 ## Global constants (including enum values)
 
-- **Uppercase**, words separated by underscores.
+- **UPPERCASE**, words separated by underscores.
     
     e.g. `SPECIAL_NUMBER`
     
 
 ## File names
 
-- **Pascal case**
+- **PascalCase**
 
 ### Vue-specific styling
 
