@@ -473,8 +473,11 @@ user leaves the chatroom, if last user leaves the chatroom is deleted.
 
 # Blocklist API
 
-## GET requests
+- [GET requests](https://github.com/MichelleJiam/transcendence/wiki/Chat-API-documentation#get-requests-1)
+- [POST requests](https://github.com/MichelleJiam/transcendence/wiki/Chat-API-documentation#post-requests-1)
+- [DELETE requests](https://github.com/MichelleJiam/transcendence/wiki/Chat-API-documentation#delete-requests-1)
 
+## GET requests
 
 ### Get blocklist of current user
 `/blocklist/user/:userId`
