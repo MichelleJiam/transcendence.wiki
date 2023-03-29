@@ -1,11 +1,14 @@
 The chat API consists of 4 different components, the chat itself, its messages, penalties and the blocklist.
 
+- [Chat/message API](https://github.com/MichelleJiam/transcendence/wiki/Chat-API-documentation#chatmessage-api)
+- [Blocklist API](https://github.com/MichelleJiam/transcendence/wiki/Chat-API-documentation#blocklist-api)
+
 # Chat/Message API
 
-- GET requests
-- POST requests
-- PUT requests
-- DELETE requests
+- [GET requests](https://github.com/MichelleJiam/transcendence/wiki/Chat-API-documentation#get-requests)
+- [POST requests](https://github.com/MichelleJiam/transcendence/wiki/Chat-API-documentation#post-requests)
+- [PUT requests](https://github.com/MichelleJiam/transcendence/wiki/Chat-API-documentation#put-requests)
+- [DELETE requests](https://github.com/MichelleJiam/transcendence/wiki/Chat-API-documentation#delete-requests)
 
 ## Get requests
 
@@ -472,6 +475,8 @@ user leaves the chatroom, if last user leaves the chatroom is deleted.
 
 ## GET requests
 
+
+### Get blocklist of current user
 `/blocklist/user/:userId`
 
 ```tsx
@@ -491,6 +496,7 @@ grabs users blocked by a certain user
 
 ## POST requests
 
+### Create a new block entry
 `/blocklist/create`
 
 ```tsx
@@ -514,6 +520,7 @@ class Blocklist {
 
 ## DELETE requests
 
+### Remove a block entry
 `/blocklist/delete`
 
 ```tsx
