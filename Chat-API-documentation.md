@@ -72,7 +72,7 @@ returns a list of Chatrooms:
 class Chatroom {
 	id!: number;
   type!: string; // public, private, password
-	password!: string; // needs hashing
+	password!: string;
 	chatroomName!: string;
 	message!: Message[];
 	penalty!: Penalty[];
@@ -224,35 +224,6 @@ class Chatroom {
 ```
 
 Creates a chatroom using the **createChatroomDto** object. If an error occurs, a 4xx is thrown.
-
-### Create Message
-
-`/chat/post_message` - ****************DEV ONLY****************
-
-```tsx
-async postMessageToChatroom(
-    @Body() createMessageDto: CreateMessageDto,
-  ): Promise<Message>
-
-createMessageDto:
-class CreateMessageDto {
-  chatroomId!: number;
-  body!: string;
-  userId!: number;
-}
-
-returns:
-class Message {
-  public id!: number;
-  public body!: string;
-  createdAt!: Date;
-  public userId!: User;
-  public chatroomId!: Chatroom;
-}
-
-```
-
-workaround for populating database manually, will be removed on production
 
 ### Create Penalty
 
