@@ -7,8 +7,6 @@ The chat API consists of 4 different components, the chat itself, its messages, 
 - POST requests
 - PUT requests
 - DELETE requests
-- CLASSES
-- DTOs
 
 ## Get requests
 
@@ -473,7 +471,7 @@ user leaves the chatroom, if last user leaves the chatroom is deleted.
 
 # Blocklist API
 
-# GET requests
+## GET requests
 
 `/blocklist/user/:userId`
 
@@ -492,7 +490,7 @@ class Blocklist {
 
 grabs users blocked by a certain user
 
-# POST requests
+## POST requests
 
 `/blocklist/create`
 
@@ -515,7 +513,7 @@ class Blocklist {
 }
 ```
 
-# DELETE requests
+## DELETE requests
 
 `/blocklist/delete`
 
