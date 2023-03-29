@@ -5,4 +5,4 @@ General
 - [Videos](https://github.com/MichelleJiam/transcendence/wiki/Videos)
 
 API documentation
-- [Chat API](https://github.com/MichelleJiam/transcendence/wiki/Chat-API-documentation)
+- [Chat](https://github.com/MichelleJiam/transcendence/wiki/Chat-API-documentation)
