@@ -1,6 +1,6 @@
 The chat API consists of 4 different components, the chat itself, its messages, penalties and the blocklist.
 
-# API calls in the backend for the chat
+# Chat/Message API
 
 - GET requests
 - POST requests
